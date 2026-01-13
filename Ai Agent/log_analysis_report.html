@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Log Analysis Report</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        header {
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .timestamp {
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+        .summary-item {
+            display: flex;
+            padding: 10px;
+            margin: 5px 0;
+            background: white;
+            border-radius: 3px;
+        }
+        .summary-key {
+            font-weight: bold;
+            color: #34495e;
+            min-width: 200px;
+        }
+        .summary-value {
+            color: #2c3e50;
+        }
+        .severity-critical { color: #e74c3c; font-weight: bold; }
+        .severity-high { color: #e67e22; font-weight: bold; }
+        .severity-medium { color: #f39c12; }
+        .severity-low { color: #27ae60; }
+        .observation {
+            padding: 15px;
+            margin: 10px 0;
+            background: white;
+            border-left: 4px solid #3498db;
+            border-radius: 3px;
+        }
+        .root-cause-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+        .root-cause-table th {
+            background: #34495e;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        .root-cause-table td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .root-cause-table tr:hover {
+            background: #f5f5f5;
+        }
+        .confidence-high { color: #27ae60; font-weight: bold; }
+        .confidence-medium { color: #f39c12; }
+        .confidence-low { color: #e74c3c; }
+        .remediation-step {
+            padding: 15px;
+            margin: 10px 0;
+            background: white;
+            border-radius: 3px;
+            border-left: 4px solid #9b59b6;
+        }
+        .step-title {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        .step-description {
+            color: #555;
+            margin-left: 20px;
+        }
+        .monitoring-item {
+            padding: 15px;
+            margin: 10px 0;
+            background: white;
+            border-radius: 3px;
+        }
+        .metric-name {
+            font-weight: bold;
+            color: #3498db;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class='container'>
+        <header>
+            <h1>🔍 AI Log Analysis Report</h1>
+            <p class='timestamp'>Generated: 2026-01-13 12:04:59 UTC</p>
+        </header>
+        <section class='summary'>
+            <h2>📊 Incident Summary</h2>
+<div class="summary-item"><span class="summary-key">Affected Service(s):</span><span class="summary-value">unavailable</span></div>
+<div class="summary-item"><span class="summary-key">Environment:</span><span class="summary-value">production</span></div>
+<div class="summary-item"><span class="summary-key">Severity:</span><span class="summary-value severity-medium">Medium</span></div>
+<div class="summary-item"><span class="summary-key">Total Logs:</span><span class="summary-value">1005</span></div>
+<div class="summary-item"><span class="summary-key">Anomalies:</span><span class="summary-value">7</span></div>
+<div class="summary-item"><span class="summary-key">Root Causes:</span><span class="summary-value">5</span></div>
+        </section>
+        <section class='observations'>
+            <h2>📊 Key Observations</h2>
+<div class="observation"><strong>Timeout</strong>: Timeout errors detected (382 occurrences)</div>
+<div class="observation"><strong>Connection Failure</strong>: Connection failures detected (61 occurrences)</div>
+<div class="observation"><strong>Repeated Failure</strong>: Repeated failures in unavailable: N-N-N N:N:N ERROR [api-service] Service unavailabl... (35 occurrences)</div>
+<div class="observation"><strong>Database Error</strong>: Database errors detected (168 occurrences)</div>
+<div class="observation"><strong>Resource Exhaustion</strong>: Connection exhaustion detected (61 occurrences)</div>
+        </section>
+        <section class='root-causes'>
+            <h2>🧠 Root Cause Analysis</h2>
+<table class="root-cause-table">
+<tr><th>Root Cause</th><th>Evidence</th><th>Confidence</th></tr>
+<tr><td>Connection Exhaustion</td><td>    2024-01-15 10:30:15 ERROR [database-service] C...</td><td class="confidence-high">90%</td></tr>
+<tr><td>Database Issue</td><td>    2024-01-15 10:30:15 ERROR [database-service] C...</td><td class="confidence-high">85%</td></tr>
+<tr><td>Timeout Issues</td><td>    2024-01-15 10:30:17 ERROR [api-service] Databa...</td><td class="confidence-medium">70%</td></tr>
+<tr><td>Repeated Failure: N-N-N N:N:N ERROR [api-service] Service unavailabl</td><td>2024-01-15 10:31:17 ERROR [api-service] Service un...</td><td class="confidence-medium">70%</td></tr>
+<tr><td>Connection Failure</td><td>    2024-01-15 10:30:15 ERROR [database-service] C...</td><td class="confidence-medium">70%</td></tr>
+</table>
+        </section>
+        <section class='remediation'>
+            <h2>🔧 Recommended Actions</h2>
+<h3>Connection Exhaustion</h3>
+<h4>Immediate Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Increase Connection Pool Size</div><div class="step-description">Temporarily increase database/connection pool size to handle current load</div></div>
+<h4>Long-Term Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Optimize Resource Usage</div><div class="step-description">Review and optimize connection usage patterns in application code</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Implement Resource Limits</div><div class="step-description">Set appropriate resource limits and implement auto-scaling policies</div></div>
+<h3>Database Issue</h3>
+<h4>Immediate Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Check Database Status</div><div class="step-description">Verify database server is running and accessible</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Review Active Connections</div><div class="step-description">Check for connection leaks or long-running queries blocking the database</div></div>
+<h4>Long-Term Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Optimize Database Queries</div><div class="step-description">Review and optimize slow or resource-intensive database queries</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Implement Connection Pooling Best Practices</div><div class="step-description">Review connection pool configuration and implement proper connection lifecycle management</div></div>
+<h3>Timeout Issues</h3>
+<h4>Immediate Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Verify Dependency Service Status</div><div class="step-description">Check if upstream dependency services are operational</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Enable Circuit Breaker Fallback</div><div class="step-description">If circuit breaker exists, verify fallback mechanisms are working</div></div>
+<h4>Long-Term Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Implement Circuit Breaker Pattern</div><div class="step-description">Implement circuit breaker pattern to gracefully handle dependency failures</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Add Dependency Health Checks</div><div class="step-description">Implement health checks and monitoring for all critical dependencies</div></div>
+<h3>Repeated Failure: N-N-N N:N:N ERROR [api-service] Service unavailabl</h3>
+<h4>Immediate Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Rollback Recent Deployment</div><div class="step-description">If issue started after recent deployment, consider rolling back to previous version</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Enable Detailed Logging</div><div class="step-description">Enable debug/trace logging for affected services to gather more diagnostic information</div></div>
+<h4>Long-Term Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Fix Application Code</div><div class="step-description">Address the root cause in application code: Repeated Failure: N-N-N N:N:N ERROR [api-service] Service unavailabl</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Add Error Handling</div><div class="step-description">Implement proper error handling and retry logic for similar scenarios</div></div>
+<h3>Connection Failure</h3>
+<h4>Immediate Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Verify Network Connectivity</div><div class="step-description">Test connectivity between affected services and their dependencies</div></div>
+<div class="remediation-step"><div class="step-title">Step 2: Check Firewall Rules</div><div class="step-description">Verify firewall rules allow traffic between affected services</div></div>
+<h4>Long-Term Fixes:</h4>
+<div class="remediation-step"><div class="step-title">Step 1: Network Architecture Review</div><div class="step-description">Review network architecture and implement redundancy for critical paths</div></div>
+        </section>
+        <section class='monitoring'>
+            <h2>🚨 Prevention & Monitoring Suggestions</h2>
+<div class="monitoring-item"><span class="metric-name">Connection Usage</span>: Alert when connection usage exceeds 80% (Threshold: 80%)</div>
+<div class="monitoring-item"><span class="metric-name">Service Health</span>: Implement health check endpoints and monitor service availability (Threshold: Any degradation)</div>
+<div class="monitoring-item"><span class="metric-name">Database Connection Pool Usage</span>: Alert when connection pool usage exceeds 75% (Threshold: 75%)</div>
+<div class="monitoring-item"><span class="metric-name">Database Query Duration</span>: Alert when slow queries detected (Threshold: 1 second)</div>
+<div class="monitoring-item"><span class="metric-name">Service Health</span>: Implement health check endpoints and monitor service availability (Threshold: Any degradation)</div>
+<div class="monitoring-item"><span class="metric-name">Service Health</span>: Implement health check endpoints and monitor service availability (Threshold: Any degradation)</div>
+<div class="monitoring-item"><span class="metric-name">Error Rate</span>: Alert when error rate exceeds threshold for services: unavailable (Threshold: 5 errors/minute)</div>
+<div class="monitoring-item"><span class="metric-name">Service Health</span>: Implement health check endpoints and monitor service availability (Threshold: Any degradation)</div>
+<div class="monitoring-item"><span class="metric-name">Network Latency</span>: Alert when network latency exceeds threshold between services (Threshold: 100ms)</div>
+<div class="monitoring-item"><span class="metric-name">Service Health</span>: Implement health check endpoints and monitor service availability (Threshold: Any degradation)</div>
+        </section>
+    </div>
+</body>
+</html>

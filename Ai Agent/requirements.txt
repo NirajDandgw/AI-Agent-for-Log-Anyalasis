@@ -1,0 +1,21 @@
+# AI-Driven Log Analysis and Root Cause Identification Agent
+# Requirements file
+
+# Core dependencies
+python-dateutil>=2.8.2
+
+# Optional: For enhanced data processing (uncomment if needed)
+# pandas>=1.5.0
+# numpy>=1.23.0
+
+# Optional: For machine learning enhancements (uncomment if needed)
+# scikit-learn>=1.2.0
+
+# Optional: For advanced pattern matching (uncomment if needed)
+# regex>=2022.10.31
+
+# Development dependencies (optional)
+# pytest>=7.2.0
+# black>=23.0.0
+# flake8>=6.0.0
+

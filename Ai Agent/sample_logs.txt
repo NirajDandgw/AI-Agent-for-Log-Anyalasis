@@ -1,0 +1,1007 @@
+
+    2024-01-15 10:30:15 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+    2024-01-15 10:30:16 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+    2024-01-15 10:30:17 ERROR [api-service] Database query timeout: 30 seconds exceeded
+    2024-01-15 10:30:18 ERROR [api-service] Database query timeout: 30 seconds exceeded
+    2024-01-15 10:30:19 FATAL [api-service] Service unavailable: Cannot process requests
+ 2024-01-15 10:30:00 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:30:01 ERROR [database-service] Failed to acquire DB connection after 3232 ms
+2024-01-15 10:30:02 ERROR [auth-service] Authentication request timeout after 4257 ms
+2024-01-15 10:30:04 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:30:06 ERROR [auth-service] Authentication request timeout after 1910 ms
+2024-01-15 10:30:06 FATAL [auth-service] Authentication request timeout after 2363 ms
+2024-01-15 10:30:07 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:30:07 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:30:08 ERROR [auth-service] Authentication request timeout after 2654 ms
+2024-01-15 10:30:10 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:30:10 WARN [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:30:11 ERROR [auth-service] Authentication request timeout after 2689 ms
+2024-01-15 10:30:13 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:30:15 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:16 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:30:18 FATAL [database-service] Slow query detected: execution time 1848 ms
+2024-01-15 10:30:20 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:22 ERROR [database-service] Slow query detected: execution time 4286 ms
+2024-01-15 10:30:23 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:30:25 ERROR [database-service] Slow query detected: execution time 539 ms
+2024-01-15 10:30:26 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:26 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:30:27 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:30:27 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:30:28 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:30:28 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:30:29 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:30:30 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:30:30 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:30:31 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:31 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:31 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:31 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:30:31 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:30:31 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:30:32 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:34 ERROR [database-service] Failed to acquire DB connection after 2920 ms
+2024-01-15 10:30:35 ERROR [database-service] Failed to acquire DB connection after 1392 ms
+2024-01-15 10:30:36 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:38 FATAL [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:30:38 ERROR [database-service] Slow query detected: execution time 1157 ms
+2024-01-15 10:30:39 WARN [order-service] Failed to persist order record
+2024-01-15 10:30:39 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:39 WARN [order-service] Failed to persist order record
+2024-01-15 10:30:40 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:30:41 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:30:42 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:42 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:42 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:44 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:30:46 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:47 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:47 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:30:48 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:30:50 ERROR [auth-service] Authentication request timeout after 3588 ms
+2024-01-15 10:30:50 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:30:51 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:30:51 WARN [database-service] Slow query detected: execution time 1532 ms
+2024-01-15 10:30:51 WARN [order-service] Failed to persist order record
+2024-01-15 10:30:53 ERROR [order-service] Failed to persist order record
+2024-01-15 10:30:53 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:30:54 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:30:56 WARN [order-service] Failed to persist order record
+2024-01-15 10:30:56 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:30:56 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:30:57 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:30:58 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:30:59 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:31:00 ERROR [database-service] Failed to acquire DB connection after 685 ms
+2024-01-15 10:31:00 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:31:01 ERROR [database-service] Slow query detected: execution time 2870 ms
+2024-01-15 10:31:01 WARN [auth-service] Authentication request timeout after 2078 ms
+2024-01-15 10:31:03 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:31:04 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:06 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:31:06 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:31:07 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:31:08 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:31:09 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:31:11 WARN [database-service] Failed to acquire DB connection after 579 ms
+2024-01-15 10:31:13 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:31:13 ERROR [database-service] Slow query detected: execution time 2576 ms
+2024-01-15 10:31:15 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:31:16 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:31:17 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:31:19 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:21 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:31:22 ERROR [database-service] Failed to acquire DB connection after 891 ms
+2024-01-15 10:31:22 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:31:23 WARN [database-service] Failed to acquire DB connection after 1006 ms
+2024-01-15 10:31:25 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:26 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:31:27 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:28 WARN [database-service] Failed to acquire DB connection after 2915 ms
+2024-01-15 10:31:30 FATAL [order-service] Failed to persist order record
+2024-01-15 10:31:31 ERROR [order-service] Failed to persist order record
+2024-01-15 10:31:33 FATAL [database-service] Slow query detected: execution time 4513 ms
+2024-01-15 10:31:35 WARN [order-service] Failed to persist order record
+2024-01-15 10:31:35 ERROR [order-service] Failed to persist order record
+2024-01-15 10:31:37 WARN [auth-service] Authentication request timeout after 3438 ms
+2024-01-15 10:31:38 ERROR [order-service] Failed to persist order record
+2024-01-15 10:31:38 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:31:40 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:40 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:31:41 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:31:42 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:31:44 ERROR [order-service] Failed to persist order record
+2024-01-15 10:31:44 ERROR [database-service] Slow query detected: execution time 2898 ms
+2024-01-15 10:31:46 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:31:47 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:31:47 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:31:48 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:31:50 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:51 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:31:51 FATAL [database-service] Failed to acquire DB connection after 2325 ms
+2024-01-15 10:31:52 ERROR [database-service] Failed to acquire DB connection after 4216 ms
+2024-01-15 10:31:54 WARN [order-service] Failed to persist order record
+2024-01-15 10:31:54 ERROR [auth-service] Authentication request timeout after 2867 ms
+2024-01-15 10:31:55 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:56 ERROR [auth-service] Authentication request timeout after 3073 ms
+2024-01-15 10:31:57 ERROR [database-service] Slow query detected: execution time 2399 ms
+2024-01-15 10:31:57 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:31:57 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:31:58 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:00 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:00 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:00 ERROR [auth-service] Authentication request timeout after 1100 ms
+2024-01-15 10:32:02 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:04 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:32:04 ERROR [database-service] Slow query detected: execution time 4820 ms
+2024-01-15 10:32:04 ERROR [database-service] Slow query detected: execution time 3800 ms
+2024-01-15 10:32:05 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:05 WARN [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:32:05 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:32:06 WARN [order-service] Failed to persist order record
+2024-01-15 10:32:06 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:32:06 WARN [database-service] Failed to acquire DB connection after 3976 ms
+2024-01-15 10:32:07 ERROR [database-service] Slow query detected: execution time 3228 ms
+2024-01-15 10:32:07 WARN [database-service] Slow query detected: execution time 3240 ms
+2024-01-15 10:32:08 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:10 ERROR [database-service] Slow query detected: execution time 1707 ms
+2024-01-15 10:32:12 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:12 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:32:14 ERROR [database-service] Failed to acquire DB connection after 1144 ms
+2024-01-15 10:32:16 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:32:18 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:32:19 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:19 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:20 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:22 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:22 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:32:24 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:24 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:26 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:32:26 ERROR [database-service] Failed to acquire DB connection after 3589 ms
+2024-01-15 10:32:26 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:32:27 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:27 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:28 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:32:28 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:32:30 WARN [order-service] Failed to persist order record
+2024-01-15 10:32:32 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:33 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:32:34 WARN [auth-service] Authentication request timeout after 3660 ms
+2024-01-15 10:32:36 WARN [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:32:36 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:32:37 FATAL [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:32:37 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:32:37 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:32:37 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:37 ERROR [database-service] Failed to acquire DB connection after 4310 ms
+2024-01-15 10:32:37 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:37 ERROR [database-service] Slow query detected: execution time 4545 ms
+2024-01-15 10:32:39 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:40 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:42 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:32:44 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:32:45 WARN [auth-service] Authentication request timeout after 790 ms
+2024-01-15 10:32:46 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:32:48 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:32:50 ERROR [database-service] Failed to acquire DB connection after 4081 ms
+2024-01-15 10:32:52 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:32:53 ERROR [order-service] Failed to persist order record
+2024-01-15 10:32:55 FATAL [order-service] Failed to persist order record
+2024-01-15 10:32:55 ERROR [auth-service] Authentication request timeout after 2883 ms
+2024-01-15 10:32:57 ERROR [database-service] Slow query detected: execution time 4905 ms
+2024-01-15 10:32:57 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:32:59 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:01 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:02 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:33:04 WARN [database-service] Slow query detected: execution time 1735 ms
+2024-01-15 10:33:04 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:05 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:05 WARN [order-service] Failed to persist order record
+2024-01-15 10:33:06 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:06 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:33:08 ERROR [auth-service] Authentication request timeout after 2852 ms
+2024-01-15 10:33:08 FATAL [database-service] Failed to acquire DB connection after 3516 ms
+2024-01-15 10:33:10 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:10 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:10 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:12 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:13 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:14 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:16 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:33:17 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:19 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:19 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:21 FATAL [database-service] Slow query detected: execution time 888 ms
+2024-01-15 10:33:22 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:22 ERROR [database-service] Failed to acquire DB connection after 1950 ms
+2024-01-15 10:33:22 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:33:24 ERROR [database-service] Failed to acquire DB connection after 912 ms
+2024-01-15 10:33:24 FATAL [order-service] Failed to persist order record
+2024-01-15 10:33:25 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:25 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:26 ERROR [auth-service] Authentication request timeout after 1682 ms
+2024-01-15 10:33:26 FATAL [order-service] Failed to persist order record
+2024-01-15 10:33:28 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:30 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:30 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:33:30 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:33:32 ERROR [database-service] Slow query detected: execution time 2524 ms
+2024-01-15 10:33:34 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:33:35 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:36 WARN [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:33:38 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:33:38 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:40 WARN [auth-service] Authentication request timeout after 1008 ms
+2024-01-15 10:33:40 WARN [order-service] Failed to persist order record
+2024-01-15 10:33:40 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:40 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:33:40 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:33:40 WARN [order-service] Failed to persist order record
+2024-01-15 10:33:42 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:33:44 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:45 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:33:46 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:46 ERROR [order-service] Failed to persist order record
+2024-01-15 10:33:48 ERROR [auth-service] Authentication request timeout after 4058 ms
+2024-01-15 10:33:49 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:33:49 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:51 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:53 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:33:53 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:33:54 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:33:54 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:33:54 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:33:56 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:33:57 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:33:59 ERROR [auth-service] Authentication request timeout after 4479 ms
+2024-01-15 10:34:01 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:34:02 WARN [auth-service] Authentication request timeout after 2424 ms
+2024-01-15 10:34:02 ERROR [order-service] Failed to persist order record
+2024-01-15 10:34:02 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:34:04 ERROR [database-service] Failed to acquire DB connection after 4912 ms
+2024-01-15 10:34:04 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:06 WARN [order-service] Failed to persist order record
+2024-01-15 10:34:08 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:09 WARN [database-service] Failed to acquire DB connection after 942 ms
+2024-01-15 10:34:09 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:09 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:11 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:34:12 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:14 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:34:14 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:14 ERROR [database-service] Slow query detected: execution time 2906 ms
+2024-01-15 10:34:14 ERROR [auth-service] Authentication request timeout after 3662 ms
+2024-01-15 10:34:14 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:34:14 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:15 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:34:17 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:18 ERROR [auth-service] Authentication request timeout after 1195 ms
+2024-01-15 10:34:20 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:34:21 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:34:22 ERROR [order-service] Failed to persist order record
+2024-01-15 10:34:22 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:23 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:23 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:24 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:24 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:34:24 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:34:26 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:34:28 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:30 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:32 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:34:34 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:34:34 ERROR [database-service] Failed to acquire DB connection after 1849 ms
+2024-01-15 10:34:35 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:36 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:34:38 WARN [auth-service] Authentication request timeout after 3657 ms
+2024-01-15 10:34:38 FATAL [database-service] Slow query detected: execution time 3144 ms
+2024-01-15 10:34:38 FATAL [order-service] Failed to persist order record
+2024-01-15 10:34:38 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:34:38 ERROR [database-service] Failed to acquire DB connection after 517 ms
+2024-01-15 10:34:39 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:40 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:42 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:43 ERROR [database-service] Slow query detected: execution time 2769 ms
+2024-01-15 10:34:43 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:44 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:34:45 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:46 WARN [database-service] Failed to acquire DB connection after 3676 ms
+2024-01-15 10:34:46 ERROR [database-service] Failed to acquire DB connection after 1647 ms
+2024-01-15 10:34:48 FATAL [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:34:48 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:34:50 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:34:51 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:34:51 ERROR [database-service] Slow query detected: execution time 874 ms
+2024-01-15 10:34:51 FATAL [auth-service] Authentication request timeout after 1102 ms
+2024-01-15 10:34:52 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:52 WARN [database-service] Failed to acquire DB connection after 2706 ms
+2024-01-15 10:34:52 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:34:52 ERROR [auth-service] Authentication request timeout after 1736 ms
+2024-01-15 10:34:54 WARN [order-service] Failed to persist order record
+2024-01-15 10:34:56 WARN [order-service] Failed to persist order record
+2024-01-15 10:34:57 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:34:58 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:34:59 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:35:01 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:01 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:35:01 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:03 WARN [database-service] Failed to acquire DB connection after 2828 ms
+2024-01-15 10:35:04 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:04 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:04 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:06 ERROR [auth-service] Authentication request timeout after 4913 ms
+2024-01-15 10:35:07 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:35:08 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:35:08 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:08 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:09 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:09 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:11 WARN [order-service] Failed to persist order record
+2024-01-15 10:35:12 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:35:14 ERROR [database-service] Slow query detected: execution time 4835 ms
+2024-01-15 10:35:14 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:15 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:15 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:35:16 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:18 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:18 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:20 ERROR [database-service] Slow query detected: execution time 1537 ms
+2024-01-15 10:35:20 WARN [auth-service] Authentication request timeout after 2349 ms
+2024-01-15 10:35:20 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:20 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:20 ERROR [auth-service] Authentication request timeout after 3583 ms
+2024-01-15 10:35:21 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:35:23 ERROR [database-service] Failed to acquire DB connection after 2147 ms
+2024-01-15 10:35:23 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:35:23 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:35:25 FATAL [auth-service] Authentication request timeout after 3810 ms
+2024-01-15 10:35:25 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:27 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:28 ERROR [auth-service] Authentication request timeout after 3148 ms
+2024-01-15 10:35:30 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:35:32 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:33 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:35:33 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:35 ERROR [database-service] Failed to acquire DB connection after 3603 ms
+2024-01-15 10:35:35 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:35:36 ERROR [auth-service] Authentication request timeout after 4452 ms
+2024-01-15 10:35:37 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:35:39 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:41 ERROR [database-service] Slow query detected: execution time 4656 ms
+2024-01-15 10:35:41 ERROR [order-service] Failed to persist order record
+2024-01-15 10:35:41 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:35:41 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:42 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:42 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:44 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:46 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:47 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:35:48 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:35:48 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:35:50 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:35:50 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:35:50 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:35:52 ERROR [database-service] Failed to acquire DB connection after 739 ms
+2024-01-15 10:35:52 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:35:53 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:35:55 ERROR [auth-service] Authentication request timeout after 1171 ms
+2024-01-15 10:35:57 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:35:58 ERROR [database-service] Slow query detected: execution time 2960 ms
+2024-01-15 10:36:00 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:02 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:36:04 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:36:06 ERROR [database-service] Slow query detected: execution time 1940 ms
+2024-01-15 10:36:08 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:36:10 ERROR [auth-service] Authentication request timeout after 4319 ms
+2024-01-15 10:36:11 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:11 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:36:11 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:11 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:11 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:36:11 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:36:12 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:36:13 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:36:13 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:14 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:36:15 WARN [database-service] Slow query detected: execution time 4398 ms
+2024-01-15 10:36:15 ERROR [database-service] Slow query detected: execution time 2000 ms
+2024-01-15 10:36:15 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:17 ERROR [order-service] Failed to persist order record
+2024-01-15 10:36:17 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:36:18 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:18 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:20 FATAL [auth-service] Authentication request timeout after 4803 ms
+2024-01-15 10:36:20 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:36:21 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:21 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:36:21 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:36:23 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:24 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:36:24 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:36:25 FATAL [database-service] Slow query detected: execution time 1210 ms
+2024-01-15 10:36:27 FATAL [auth-service] Authentication request timeout after 2469 ms
+2024-01-15 10:36:29 ERROR [auth-service] Authentication request timeout after 2678 ms
+2024-01-15 10:36:30 WARN [database-service] Slow query detected: execution time 4924 ms
+2024-01-15 10:36:30 WARN [order-service] Failed to persist order record
+2024-01-15 10:36:30 WARN [database-service] Failed to acquire DB connection after 2913 ms
+2024-01-15 10:36:32 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:36:32 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:34 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:36:36 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:36:38 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:40 ERROR [auth-service] Authentication request timeout after 4025 ms
+2024-01-15 10:36:42 ERROR [database-service] Failed to acquire DB connection after 2884 ms
+2024-01-15 10:36:43 ERROR [database-service] Slow query detected: execution time 1413 ms
+2024-01-15 10:36:44 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:44 ERROR [database-service] Failed to acquire DB connection after 2334 ms
+2024-01-15 10:36:44 FATAL [auth-service] Authentication request timeout after 4830 ms
+2024-01-15 10:36:46 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:36:47 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:36:49 WARN [database-service] Failed to acquire DB connection after 4425 ms
+2024-01-15 10:36:51 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:36:53 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:36:53 ERROR [order-service] Failed to persist order record
+2024-01-15 10:36:55 FATAL [database-service] Failed to acquire DB connection after 979 ms
+2024-01-15 10:36:56 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:56 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:36:57 FATAL [auth-service] Authentication request timeout after 2269 ms
+2024-01-15 10:36:57 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:36:57 ERROR [order-service] Failed to persist order record
+2024-01-15 10:36:57 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:36:58 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:36:59 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:37:01 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:37:02 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:37:04 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:05 ERROR [database-service] Slow query detected: execution time 639 ms
+2024-01-15 10:37:07 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:37:08 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:37:09 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:09 ERROR [order-service] Failed to persist order record
+2024-01-15 10:37:11 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:11 WARN [order-service] Failed to persist order record
+2024-01-15 10:37:11 ERROR [database-service] Slow query detected: execution time 2017 ms
+2024-01-15 10:37:13 FATAL [database-service] Slow query detected: execution time 1519 ms
+2024-01-15 10:37:14 ERROR [auth-service] Authentication request timeout after 1982 ms
+2024-01-15 10:37:15 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:37:16 WARN [database-service] Failed to acquire DB connection after 3015 ms
+2024-01-15 10:37:18 ERROR [auth-service] Authentication request timeout after 730 ms
+2024-01-15 10:37:18 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:37:20 ERROR [order-service] Failed to persist order record
+2024-01-15 10:37:20 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:37:22 ERROR [database-service] Failed to acquire DB connection after 2250 ms
+2024-01-15 10:37:22 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:37:22 WARN [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:37:24 ERROR [order-service] Failed to persist order record
+2024-01-15 10:37:26 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:37:27 FATAL [database-service] Slow query detected: execution time 3825 ms
+2024-01-15 10:37:27 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:37:28 WARN [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:37:30 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:32 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:37:32 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:32 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:37:32 ERROR [order-service] Failed to persist order record
+2024-01-15 10:37:34 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:37:36 WARN [order-service] Failed to persist order record
+2024-01-15 10:37:37 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:37:39 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:37:41 FATAL [database-service] Slow query detected: execution time 2769 ms
+2024-01-15 10:37:42 WARN [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:37:43 WARN [auth-service] Authentication request timeout after 1199 ms
+2024-01-15 10:37:43 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:37:44 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:37:45 ERROR [auth-service] Authentication request timeout after 1396 ms
+2024-01-15 10:37:46 ERROR [auth-service] Authentication request timeout after 4435 ms
+2024-01-15 10:37:46 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:37:48 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:37:48 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:50 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:37:51 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:37:53 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:37:53 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:37:55 FATAL [auth-service] Authentication request timeout after 1664 ms
+2024-01-15 10:37:57 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:37:58 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:37:59 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:00 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:38:00 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:02 WARN [auth-service] Authentication request timeout after 4991 ms
+2024-01-15 10:38:04 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:38:05 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:38:07 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:07 ERROR [auth-service] Authentication request timeout after 3022 ms
+2024-01-15 10:38:07 ERROR [order-service] Failed to persist order record
+2024-01-15 10:38:09 ERROR [database-service] Slow query detected: execution time 4581 ms
+2024-01-15 10:38:09 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:10 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:11 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:13 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:38:14 ERROR [auth-service] Authentication request timeout after 1884 ms
+2024-01-15 10:38:15 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:17 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:18 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:18 WARN [database-service] Failed to acquire DB connection after 1830 ms
+2024-01-15 10:38:19 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:20 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:21 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:23 FATAL [database-service] Slow query detected: execution time 4976 ms
+2024-01-15 10:38:23 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:25 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:26 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:26 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:28 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:38:28 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:28 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:38:29 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:31 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:38:33 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:35 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:35 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:35 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:37 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:37 FATAL [database-service] Failed to acquire DB connection after 885 ms
+2024-01-15 10:38:39 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:41 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:42 ERROR [order-service] Failed to persist order record
+2024-01-15 10:38:44 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:38:46 WARN [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:38:46 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:47 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:38:49 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:49 WARN [order-service] Failed to persist order record
+2024-01-15 10:38:50 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:38:50 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:38:51 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:38:53 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:53 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:38:55 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:38:56 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:38:57 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:38:58 ERROR [database-service] Failed to acquire DB connection after 2392 ms
+2024-01-15 10:38:58 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:38:58 FATAL [auth-service] Authentication request timeout after 2817 ms
+2024-01-15 10:39:00 FATAL [database-service] Slow query detected: execution time 3793 ms
+2024-01-15 10:39:00 FATAL [auth-service] Authentication request timeout after 2678 ms
+2024-01-15 10:39:01 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:01 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:03 WARN [order-service] Failed to persist order record
+2024-01-15 10:39:03 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:03 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:03 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:03 ERROR [database-service] Slow query detected: execution time 4389 ms
+2024-01-15 10:39:03 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:39:04 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:39:06 WARN [database-service] Failed to acquire DB connection after 3145 ms
+2024-01-15 10:39:06 FATAL [order-service] Failed to persist order record
+2024-01-15 10:39:07 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:09 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:39:10 ERROR [auth-service] Authentication request timeout after 2145 ms
+2024-01-15 10:39:10 ERROR [database-service] Slow query detected: execution time 2485 ms
+2024-01-15 10:39:11 ERROR [order-service] Failed to persist order record
+2024-01-15 10:39:12 ERROR [database-service] Slow query detected: execution time 1371 ms
+2024-01-15 10:39:12 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:39:14 FATAL [database-service] Slow query detected: execution time 2912 ms
+2024-01-15 10:39:15 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:39:17 ERROR [database-service] Slow query detected: execution time 1588 ms
+2024-01-15 10:39:17 WARN [database-service] Slow query detected: execution time 1905 ms
+2024-01-15 10:39:19 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:39:20 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:20 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:39:21 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:22 ERROR [auth-service] Authentication request timeout after 2490 ms
+2024-01-15 10:39:23 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:25 WARN [database-service] Slow query detected: execution time 621 ms
+2024-01-15 10:39:25 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:39:27 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:39:28 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:39:29 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:30 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:39:32 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:39:33 WARN [database-service] Slow query detected: execution time 2890 ms
+2024-01-15 10:39:35 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:39:35 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:35 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:37 ERROR [auth-service] Authentication request timeout after 1924 ms
+2024-01-15 10:39:37 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:39:39 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:39:41 ERROR [auth-service] Authentication request timeout after 3506 ms
+2024-01-15 10:39:42 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:39:42 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:39:44 FATAL [order-service] Failed to persist order record
+2024-01-15 10:39:44 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:39:46 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:47 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:49 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:39:49 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:51 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:39:53 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:39:55 FATAL [order-service] Failed to persist order record
+2024-01-15 10:39:57 ERROR [database-service] Slow query detected: execution time 3386 ms
+2024-01-15 10:39:58 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:39:58 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:40:00 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:40:00 ERROR [auth-service] Authentication request timeout after 4925 ms
+2024-01-15 10:40:00 FATAL [order-service] Failed to persist order record
+2024-01-15 10:40:01 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:40:01 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:40:01 FATAL [database-service] Slow query detected: execution time 3935 ms
+2024-01-15 10:40:03 FATAL [auth-service] Authentication request timeout after 4227 ms
+2024-01-15 10:40:05 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:40:06 ERROR [order-service] Failed to persist order record
+2024-01-15 10:40:06 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:40:06 FATAL [database-service] Failed to acquire DB connection after 2971 ms
+2024-01-15 10:40:08 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:08 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:10 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:40:12 ERROR [order-service] Failed to persist order record
+2024-01-15 10:40:14 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:40:14 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:40:16 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:17 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:17 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:40:18 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:40:19 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:40:21 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:40:23 ERROR [auth-service] Authentication request timeout after 4762 ms
+2024-01-15 10:40:23 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:40:24 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:40:26 WARN [database-service] Slow query detected: execution time 4736 ms
+2024-01-15 10:40:26 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:26 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:40:27 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:40:27 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:40:28 ERROR [order-service] Failed to persist order record
+2024-01-15 10:40:28 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:40:29 FATAL [order-service] Failed to persist order record
+2024-01-15 10:40:31 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:40:31 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:40:32 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:34 WARN [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:40:35 WARN [order-service] Failed to persist order record
+2024-01-15 10:40:37 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:40:38 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:40:38 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:40:38 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:40:39 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:40:39 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:40:39 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:40:39 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:40:40 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:40:40 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:40:40 WARN [database-service] Slow query detected: execution time 3819 ms
+2024-01-15 10:40:42 ERROR [auth-service] Authentication request timeout after 898 ms
+2024-01-15 10:40:42 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:40:44 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:40:45 WARN [order-service] Failed to persist order record
+2024-01-15 10:40:47 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:40:48 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:40:50 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:40:52 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:40:52 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:40:54 ERROR [auth-service] Authentication request timeout after 1583 ms
+2024-01-15 10:40:56 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:40:58 FATAL [order-service] Failed to persist order record
+2024-01-15 10:40:58 ERROR [auth-service] Authentication request timeout after 3176 ms
+2024-01-15 10:40:59 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:01 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:41:01 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:02 ERROR [database-service] Failed to acquire DB connection after 4918 ms
+2024-01-15 10:41:03 ERROR [database-service] Failed to acquire DB connection after 3884 ms
+2024-01-15 10:41:04 FATAL [database-service] Failed to acquire DB connection after 4817 ms
+2024-01-15 10:41:06 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:06 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:41:07 ERROR [database-service] Failed to acquire DB connection after 4638 ms
+2024-01-15 10:41:09 FATAL [auth-service] Authentication request timeout after 863 ms
+2024-01-15 10:41:10 WARN [database-service] Slow query detected: execution time 4731 ms
+2024-01-15 10:41:12 ERROR [database-service] Slow query detected: execution time 3243 ms
+2024-01-15 10:41:14 ERROR [order-service] Failed to persist order record
+2024-01-15 10:41:14 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:16 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:17 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:19 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:19 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:19 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:20 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:41:21 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:22 ERROR [auth-service] Authentication request timeout after 1193 ms
+2024-01-15 10:41:23 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:24 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:41:26 FATAL [order-service] Failed to persist order record
+2024-01-15 10:41:26 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:26 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:41:27 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:27 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:27 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:28 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:41:28 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:41:30 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:41:31 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:41:32 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:32 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:34 ERROR [order-service] Failed to persist order record
+2024-01-15 10:41:34 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:34 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:34 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:36 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:41:38 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:41:40 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:41 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:43 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:44 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:44 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:41:45 ERROR [auth-service] Authentication request timeout after 3101 ms
+2024-01-15 10:41:46 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:41:46 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:47 WARN [auth-service] Authentication request timeout after 3831 ms
+2024-01-15 10:41:48 WARN [auth-service] Authentication request timeout after 3765 ms
+2024-01-15 10:41:48 ERROR [auth-service] Authentication request timeout after 3383 ms
+2024-01-15 10:41:50 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:51 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:53 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:41:54 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:41:54 ERROR [auth-service] Authentication request timeout after 2344 ms
+2024-01-15 10:41:56 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:41:56 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:41:57 ERROR [database-service] Slow query detected: execution time 1485 ms
+2024-01-15 10:41:57 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:41:57 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:41:58 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:00 WARN [order-service] Failed to persist order record
+2024-01-15 10:42:02 WARN [database-service] Failed to acquire DB connection after 1870 ms
+2024-01-15 10:42:03 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:42:04 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:42:06 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:42:08 WARN [database-service] Slow query detected: execution time 2316 ms
+2024-01-15 10:42:08 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:42:08 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:09 ERROR [database-service] Failed to acquire DB connection after 4486 ms
+2024-01-15 10:42:11 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:42:12 ERROR [database-service] Slow query detected: execution time 3401 ms
+2024-01-15 10:42:14 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:15 WARN [order-service] Failed to persist order record
+2024-01-15 10:42:17 WARN [auth-service] Authentication request timeout after 1163 ms
+2024-01-15 10:42:17 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:42:17 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:42:19 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:42:21 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:42:21 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:42:21 WARN [auth-service] Authentication request timeout after 2596 ms
+2024-01-15 10:42:21 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:42:23 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:42:24 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:42:25 ERROR [database-service] Failed to acquire DB connection after 2020 ms
+2024-01-15 10:42:26 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:42:28 ERROR [auth-service] Authentication request timeout after 4353 ms
+2024-01-15 10:42:29 ERROR [order-service] Failed to persist order record
+2024-01-15 10:42:30 ERROR [auth-service] Authentication request timeout after 2665 ms
+2024-01-15 10:42:31 WARN [auth-service] Authentication request timeout after 885 ms
+2024-01-15 10:42:33 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:42:35 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:37 ERROR [auth-service] Authentication request timeout after 4009 ms
+2024-01-15 10:42:39 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:39 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:42:41 WARN [auth-service] Authentication request timeout after 3834 ms
+2024-01-15 10:42:41 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:42 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:42:43 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:42:45 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:42:45 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:42:45 ERROR [database-service] Failed to acquire DB connection after 2245 ms
+2024-01-15 10:42:46 ERROR [database-service] Slow query detected: execution time 3066 ms
+2024-01-15 10:42:47 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:42:49 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:42:49 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:42:50 ERROR [database-service] Failed to acquire DB connection after 2627 ms
+2024-01-15 10:42:50 ERROR [order-service] Failed to persist order record
+2024-01-15 10:42:50 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:42:51 WARN [order-service] Failed to persist order record
+2024-01-15 10:42:51 ERROR [database-service] Slow query detected: execution time 3490 ms
+2024-01-15 10:42:53 WARN [database-service] Slow query detected: execution time 2525 ms
+2024-01-15 10:42:53 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:42:53 ERROR [order-service] Failed to persist order record
+2024-01-15 10:42:53 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:42:53 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:42:53 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:42:53 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:42:54 FATAL [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:42:55 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:42:55 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:42:57 ERROR [auth-service] Authentication request timeout after 1392 ms
+2024-01-15 10:42:58 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:42:58 ERROR [order-service] Failed to persist order record
+2024-01-15 10:43:00 WARN [database-service] Slow query detected: execution time 1494 ms
+2024-01-15 10:43:02 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:03 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:05 WARN [order-service] Failed to persist order record
+2024-01-15 10:43:06 ERROR [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:43:07 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:08 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:10 FATAL [order-service] Failed to persist order record
+2024-01-15 10:43:12 ERROR [auth-service] Authentication request timeout after 4501 ms
+2024-01-15 10:43:13 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:13 FATAL [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:43:15 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:16 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:18 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:43:18 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:19 ERROR [order-service] Failed to persist order record
+2024-01-15 10:43:20 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:43:21 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:21 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:43:23 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:24 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:43:26 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:43:27 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:29 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:43:29 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:43:30 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:43:31 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:32 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:33 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:43:33 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:43:35 ERROR [auth-service] Authentication request timeout after 2903 ms
+2024-01-15 10:43:36 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:37 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:43:37 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:43:37 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:39 WARN [order-service] Failed to persist order record
+2024-01-15 10:43:41 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:43:41 WARN [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:43:41 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:42 ERROR [order-service] Failed to persist order record
+2024-01-15 10:43:43 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:43:43 WARN [order-service] Failed to persist order record
+2024-01-15 10:43:44 WARN [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:43:45 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:45 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:45 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:47 WARN [database-service] Failed to acquire DB connection after 2263 ms
+2024-01-15 10:43:48 WARN [database-service] Failed to acquire DB connection after 4850 ms
+2024-01-15 10:43:50 ERROR [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:43:52 WARN [order-service] Failed to persist order record
+2024-01-15 10:43:52 FATAL [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:54 ERROR [auth-service] Authentication request timeout after 4066 ms
+2024-01-15 10:43:54 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:43:56 WARN [database-service] Failed to acquire DB connection after 960 ms
+2024-01-15 10:43:58 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:43:58 WARN [auth-service] Authentication request timeout after 4592 ms
+2024-01-15 10:44:00 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:44:01 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:03 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:44:04 ERROR [order-service] Failed to persist order record
+2024-01-15 10:44:05 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:07 FATAL [order-service] Failed to persist order record
+2024-01-15 10:44:07 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:08 ERROR [database-service] Failed to acquire DB connection after 3428 ms
+2024-01-15 10:44:09 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:44:09 ERROR [database-service] Slow query detected: execution time 3888 ms
+2024-01-15 10:44:11 FATAL [api-service] Upstream dependency failure: database-service
+2024-01-15 10:44:13 ERROR [database-service] Failed to acquire DB connection after 2265 ms
+2024-01-15 10:44:14 WARN [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:44:14 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:15 FATAL [payment-service] Retrying payment due to timeout
+2024-01-15 10:44:16 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:44:16 ERROR [order-service] Failed to persist order record
+2024-01-15 10:44:16 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:44:17 ERROR [database-service] Slow query detected: execution time 3721 ms
+2024-01-15 10:44:18 WARN [auth-service] Authentication request timeout after 1328 ms
+2024-01-15 10:44:18 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:44:20 FATAL [order-service] Failed to persist order record
+2024-01-15 10:44:21 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:21 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:21 WARN [order-service] Failed to persist order record
+2024-01-15 10:44:23 ERROR [auth-service] Authentication request timeout after 2086 ms
+2024-01-15 10:44:25 ERROR [order-service] Failed to persist order record
+2024-01-15 10:44:26 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:44:26 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:26 ERROR [auth-service] Authentication request timeout after 1732 ms
+2024-01-15 10:44:26 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:27 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:44:27 ERROR [auth-service] Authentication request timeout after 3266 ms
+2024-01-15 10:44:28 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:28 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:30 WARN [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:32 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:44:33 ERROR [auth-service] Authentication request timeout after 3793 ms
+2024-01-15 10:44:35 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:44:36 FATAL [order-service] Failed to persist order record
+2024-01-15 10:44:36 ERROR [order-service] Failed to persist order record
+2024-01-15 10:44:38 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:44:39 WARN [database-service] Slow query detected: execution time 4651 ms
+2024-01-15 10:44:40 FATAL [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:44:42 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:44:42 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:43 ERROR [database-service] Slow query detected: execution time 2338 ms
+2024-01-15 10:44:43 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:44:44 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:44:44 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:44:45 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:44:47 WARN [database-service] Slow query detected: execution time 3800 ms
+2024-01-15 10:44:49 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:44:50 ERROR [database-service] Failed to acquire DB connection after 2729 ms
+2024-01-15 10:44:50 FATAL [api-service] Database query timeout: 20 seconds exceeded
+2024-01-15 10:44:52 FATAL [auth-service] Authentication request timeout after 739 ms
+2024-01-15 10:44:52 ERROR [order-service] Failed to persist order record
+2024-01-15 10:44:54 ERROR [auth-service] Authentication request timeout after 3591 ms
+2024-01-15 10:44:54 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:44:55 ERROR [auth-service] Authentication request timeout after 2376 ms
+2024-01-15 10:44:56 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:44:58 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:44:59 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:45:01 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:45:01 FATAL [auth-service] Authentication request timeout after 4225 ms
+2024-01-15 10:45:02 ERROR [database-service] Failed to acquire DB connection after 2425 ms
+2024-01-15 10:45:04 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:45:06 WARN [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:45:08 ERROR [order-service] Failed to persist order record
+2024-01-15 10:45:08 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:45:09 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:45:11 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:45:13 FATAL [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:45:13 WARN [auth-service] Authentication request timeout after 3455 ms
+2024-01-15 10:45:14 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:45:16 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:16 WARN [order-service] Failed to persist order record
+2024-01-15 10:45:17 FATAL [database-service] Slow query detected: execution time 4247 ms
+2024-01-15 10:45:17 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:45:18 ERROR [order-service] Failed to persist order record
+2024-01-15 10:45:18 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:18 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:45:19 ERROR [auth-service] Authentication request timeout after 998 ms
+2024-01-15 10:45:19 ERROR [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:45:19 WARN [auth-service] Authentication request timeout after 3364 ms
+2024-01-15 10:45:20 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:45:22 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:45:24 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:45:25 WARN [database-service] Failed to acquire DB connection after 1675 ms
+2024-01-15 10:45:26 ERROR [auth-service] Authentication request timeout after 3102 ms
+2024-01-15 10:45:28 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:45:30 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:32 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:45:32 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:45:34 WARN [api-service] Upstream dependency failure: database-service
+2024-01-15 10:45:35 WARN [order-service] Failed to persist order record
+2024-01-15 10:45:37 WARN [order-service] Order processing delayed due to database timeout
+2024-01-15 10:45:38 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:45:38 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:40 ERROR [api-service] Database query timeout: 30 seconds exceeded
+2024-01-15 10:45:42 ERROR [auth-service] Authentication request timeout after 1337 ms
+2024-01-15 10:45:42 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:43 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:45 WARN [auth-service] Authentication request timeout after 2949 ms
+2024-01-15 10:45:47 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:45:47 ERROR [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:45:47 ERROR [auth-service] Authentication request timeout after 2766 ms
+2024-01-15 10:45:49 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:45:49 FATAL [auth-service] Authentication request timeout after 4089 ms
+2024-01-15 10:45:49 WARN [database-service] Slow query detected: execution time 3528 ms
+2024-01-15 10:45:50 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:45:51 ERROR [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:45:52 WARN [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:45:53 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:45:55 ERROR [auth-service] Authentication request timeout after 4970 ms
+2024-01-15 10:45:55 ERROR [database-service] Slow query detected: execution time 1264 ms
+2024-01-15 10:45:57 FATAL [api-service] Database query timeout: 45 seconds exceeded
+2024-01-15 10:45:59 WARN [payment-service] Retrying payment due to timeout
+2024-01-15 10:46:01 WARN [api-service] Service unavailable: Cannot process requests
+2024-01-15 10:46:03 WARN [order-service] Failed to persist order record
+2024-01-15 10:46:03 ERROR [auth-service] Authentication request timeout after 3567 ms
+2024-01-15 10:46:04 FATAL [auth-service] Failed to validate token due to DB latency
+2024-01-15 10:46:04 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:46:06 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:46:06 WARN [database-service] Connection pool exhausted: 100/100 connections in use
+2024-01-15 10:46:07 ERROR [auth-service] Authentication request timeout after 1220 ms
+2024-01-15 10:46:07 FATAL [order-service] Order processing delayed due to database timeout
+2024-01-15 10:46:09 ERROR [order-service] Failed to persist order record
+2024-01-15 10:46:09 ERROR [database-service] Slow query detected: execution time 2170 ms
+2024-01-15 10:46:09 FATAL [database-service] Slow query detected: execution time 2426 ms
+2024-01-15 10:46:11 ERROR [order-service] Order processing delayed due to database timeout
+2024-01-15 10:46:12 ERROR [payment-service] Retrying payment due to timeout
+2024-01-15 10:46:13 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:46:13 ERROR [payment-service] Payment transaction failed due to DB connection error
+2024-01-15 10:46:15 ERROR [api-service] Upstream dependency failure: database-service
+2024-01-15 10:46:15 FATAL [database-service] Failed to acquire DB connection after 4202 ms
+2024-01-15 10:46:15 ERROR [payment-service] Payment transaction failed due to DB connection error
+    
